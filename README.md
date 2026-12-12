@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="art/ic_launcher2.png" width="128" height="128" alt="Antigravity CLI for Android icon">
+  <img src="art/antigravity-app-icon.png" width="128" height="128" alt="Antigravity CLI app icon">
 </p>
 
 <h1 align="center">Antigravity CLI for Android</h1>
