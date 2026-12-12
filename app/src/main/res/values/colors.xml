@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="agy_accent">#3186FF</color>
+    <color name="agy_accent_light">#5CA2FF</color>
+    <color name="agy_drawer_bg_dark">#0D111A</color>
+    <color name="agy_drawer_bg_light">#F8FAFC</color>
+    <color name="agy_card_bg_dark">#141B29</color>
+    <color name="agy_card_bg_light">#EEF2F7</color>
+    <color name="agy_divider_dark">#1E293B</color>
+    <color name="agy_divider_light">#E2E8F0</color>
+    <color name="agy_text_primary_dark">#F1F5F9</color>
+    <color name="agy_text_secondary_dark">#94A3B8</color>
+    <color name="agy_text_primary_light">#0F172A</color>
+    <color name="agy_text_secondary_light">#64748B</color>
+    <color name="agy_toolbar_bg">#0B0F17</color>
+    <color name="agy_toolbar_active_bg">#1E293B</color>
+    <color name="agy_success">#10B981</color>
+</resources>

@@ -1,0 +1,76 @@
+name: Bug report
+description: Report a reproducible problem with the Antigravity CLI Android app
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve the app. This is a third-party project, not an official
+        Google, Termux, or Ubuntu support channel. Do not use this tracker for account or
+        billing issues with Google Antigravity itself.
+
+        Remove personal data, tokens, file contents, and account details from logs before posting.
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: A clear description of the problem and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      description: List the exact taps and commands that lead to the problem.
+      placeholder: |
+        1. Open the app
+        2. Tap ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: App version
+      description: Shown in the left drawer or in Info. Include the versionCode if possible.
+      placeholder: "1.0.0 (10009)"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Antigravity CLI version
+      description: Shown in the drawer version card, or run `agy --version`.
+      placeholder: "e.g. 1.2.3"
+  - type: input
+    attributes:
+      label: Device and Android version
+      description: Model, Android release, and ABI if known.
+      placeholder: "Pixel 8, Android 15, arm64-v8a"
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Where did it happen?
+      options:
+        - First-run setup
+        - Main Antigravity CLI session
+        - New Termux session
+        - Storage permission
+        - CLI update
+        - App install or launch
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Logs or screenshots
+      description: Paste relevant terminal output or attach screenshots. Remove secrets first.
+      render: shell
+  - type: checkboxes
+    attributes:
+      label: Checks
+      options:
+        - label: I am using an official APK from this repository's Releases page, or a build I made from this source.
+          required: true
+        - label: I searched existing issues for the same problem.
+          required: true
+        - label: I removed personal data and credentials from anything I attached.
+          required: true

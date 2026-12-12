@@ -1,0 +1,46 @@
+# Android / Gradle build output
+.gradle/
+build/
+captures/
+release/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+.externalNativeBuild/
+.cxx/
+
+# Local Android Studio / IntelliJ files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local SDK configuration
+local.properties
+
+# Signing material and credentials. NEVER commit these.
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+.signing/
+
+# Termux bootstrap archives are downloaded and SHA-256 verified at build time.
+app/src/main/cpp/bootstrap-*.zip
+
+# Local environment
+.env
+.env.*
+
+# OS noise
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo

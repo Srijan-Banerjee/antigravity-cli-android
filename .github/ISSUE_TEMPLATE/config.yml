@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Google Antigravity help
+    url: https://antigravity.google/
+    about: Account, access, and official product support are handled by Google, not this project.
+  - name: Termux project
+    url: https://github.com/termux/termux-app
+    about: Upstream Termux source and community. This app is an independent derivative.

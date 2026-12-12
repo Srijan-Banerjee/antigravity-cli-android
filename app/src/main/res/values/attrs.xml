@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="termuxActivityDrawerBackground" format="reference|color" />
+    <attr name="termuxActivityDrawerImageTint" format="reference|color" />
+    <attr name="agyDrawerDividerColor" format="reference|color" />
+    <attr name="agyDrawerTextPrimary" format="reference|color" />
+    <attr name="agyDrawerTextSecondary" format="reference|color" />
+    <attr name="agyDrawerCardBackground" format="reference" />
+    <attr name="agyAccentColor" format="reference|color" />
+</resources>

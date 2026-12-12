@@ -1,0 +1,10 @@
+1. pkg update && pkg upgrade -y
+2. pkg install proot-distro -y
+3. proot-distro install ubuntu
+4. proot-distro login ubuntu
+5. apt update && apt install curl -y
+6. curl -fsSL https://antigravity.google/cli/install.sh | bash
+7. export PATH="$HOME/.local/bin:$PATH"
+8. echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc
+9. agy --version
+10. agy
