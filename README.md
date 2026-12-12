@@ -9,6 +9,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Srijan-Banerjee/antigravity-cli-android/releases/latest">
+    <img alt="Download the latest APK" src="https://img.shields.io/badge/Download-APK-2ea44f?style=for-the-badge">
+  </a>
+</p>
+
+<p align="center">
   <img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-blue">
   <img alt="Android 7.0+" src="https://img.shields.io/badge/Android-7.0%2B-3ddc84">
   <img alt="GPLv3" src="https://img.shields.io/badge/license-GPLv3-blue">
@@ -171,7 +177,7 @@ agy
 
 ### The main screen
 
-The main screen is the terminal. When the app is fully set up, it starts the Antigravity CLI inside Ubuntu. A new **New session** tab opens with the plain-text line:
+The main screen is the terminal. When the app is fully set up, it starts the Antigravity CLI inside Ubuntu. A **New session** tab opens with the plain-text line:
 
 ```text
 Welcome to the Linux Terminal!
